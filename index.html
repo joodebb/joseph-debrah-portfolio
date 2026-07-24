@@ -1,55 +1,669 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Joseph Debrah - Business Intelligence Analyst portfolio.">
-  <title>Joseph Debrah | Business Intelligence Analyst</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <style>
-    :root { --ink:#10263d; --muted:#5f7080; --line:#dce6ed; --paper:#f6f9fb; --blue:#056baf; --teal:#00a59a; --orange:#ffad42; --white:#fff; }
-    * { box-sizing:border-box; } html { scroll-behavior:smooth; } body { margin:0; font-family:Manrope,Arial,sans-serif; color:var(--ink); background:var(--paper); line-height:1.6; }
-    a { color:inherit; text-decoration:none; } .wrap { max-width:1160px; margin:auto; padding:0 28px; }
-    nav { height:78px; display:flex; align-items:center; justify-content:space-between; position:relative; z-index:2; }
-    .brand { font-weight:800; letter-spacing:-.04em; font-size:1.22rem; } .brand span { color:var(--blue); }
-    .links { display:flex; gap:25px; align-items:center; font-size:.86rem; font-weight:700; } .links a:hover { color:var(--blue); }
-    .button { display:inline-flex; align-items:center; gap:9px; border-radius:99px; padding:12px 18px; font-size:.87rem; font-weight:800; transition:.2s; }
-    .button.primary { background:var(--ink); color:white; box-shadow:0 10px 24px #10263d25; } .button.primary:hover { transform:translateY(-2px); background:var(--blue); }
-    .button.outline { border:1px solid #b9cbd7; } .button.outline:hover { border-color:var(--blue); color:var(--blue); }
-    .hero { min-height:560px; display:grid; grid-template-columns:1.15fr .85fr; gap:52px; align-items:center; padding:58px 0 84px; }
-    .eyebrow { color:var(--blue); font: .76rem "DM Mono", monospace; font-weight:bold; letter-spacing:.12em; text-transform:uppercase; }
-    h1 { font-size:clamp(2.7rem,6vw,5.4rem); letter-spacing:-.07em; line-height:1.02; margin:16px 0 22px; max-width:710px; } h1 em { color:var(--blue); font-style:normal; }
-    .lead { font-size:1.08rem; color:var(--muted); max-width:580px; margin:0 0 30px; } .hero-actions { display:flex; flex-wrap:wrap; gap:12px; }
-    .signal { background:var(--ink); color:white; border-radius:22px; padding:28px; box-shadow:0 25px 55px #10263d2a; overflow:hidden; position:relative; }
-    .signal:after { content:""; position:absolute; width:230px; height:230px; border-radius:50%; background:#0e829d; opacity:.34; right:-98px; top:-105px; }
-    .signal h2 { font-size:.88rem; letter-spacing:.06em; text-transform:uppercase; margin:0 0 24px; color:#c5d9e8; } .metric { margin:20px 0; position:relative; z-index:1; } .metric b { display:block; font-size:2.15rem; line-height:1; letter-spacing:-.06em; color:#fff; } .metric small { color:#bfced9; font-size:.75rem; }
-    .bar { height:6px; background:#36526a; border-radius:9px; margin-top:8px; overflow:hidden; } .bar i { height:100%; display:block; border-radius:9px; background:var(--teal); } .signal-note { border-top:1px solid #39566c; padding-top:18px; font-size:.82rem; color:#c5d9e8; }
-    section { padding:82px 0; } .section-top { display:flex; justify-content:space-between; gap:25px; align-items:end; margin-bottom:35px; } h2 { margin:7px 0 0; font-size:clamp(1.8rem,3vw,2.7rem); letter-spacing:-.055em; line-height:1.1; } .section-copy { max-width:400px; color:var(--muted); font-size:.94rem; margin:0; }
-    .stats { background:white; border-top:1px solid var(--line); border-bottom:1px solid var(--line); } .stat-grid { display:grid; grid-template-columns:repeat(4,1fr); } .stat { padding:31px 28px; border-left:1px solid var(--line); } .stat:first-child { border-left:0; } .stat b { font-size:2rem; letter-spacing:-.06em; display:block; } .stat span { font-size:.78rem; color:var(--muted); }
-    .projects { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; } .project { background:white; min-height:285px; padding:27px; border:1px solid var(--line); border-radius:16px; display:flex; flex-direction:column; transition:.22s; } .project:hover { transform:translateY(-5px); box-shadow:0 18px 30px #10263d12; border-color:#afc5d3; } .project-num { font: .75rem "DM Mono",monospace; color:var(--blue); } .project h3 { font-size:1.18rem; line-height:1.22; letter-spacing:-.035em; margin:22px 0 11px; } .project p { color:var(--muted); font-size:.87rem; margin:0; } .tags { margin-top:auto; display:flex; gap:7px; flex-wrap:wrap; padding-top:20px; } .tag { font: .68rem "DM Mono",monospace; border-radius:4px; padding:4px 7px; background:#e7f1f7; color:#245472; }
-    .experience { background:var(--ink); color:white; } .experience .eyebrow { color:#50d7d0; } .experience h2 { color:white; } .timeline { max-width:880px; margin-top:45px; } .role { display:grid; grid-template-columns:150px 1fr; gap:25px; border-top:1px solid #365068; padding:27px 0; } .date { font:.75rem "DM Mono",monospace; color:#9cb4c7; padding-top:4px; } .role h3 { margin:0; font-size:1.1rem; letter-spacing:-.025em; } .company { color:#50d7d0; font-size:.85rem; font-weight:700; margin:3px 0 9px; } .role p { margin:0; color:#c7d5df; font-size:.87rem; max-width:680px; }
-    .skills-grid { display:grid; grid-template-columns:1fr 1fr; gap:18px; } .skill-block { background:white; border:1px solid var(--line); border-radius:15px; padding:25px; } .skill-block h3 { font-size:.94rem; margin:0 0 17px; } .skill-list { display:flex; flex-wrap:wrap; gap:8px; } .skill-list span { background:var(--paper); border:1px solid var(--line); border-radius:99px; padding:7px 11px; font-size:.78rem; font-weight:600; }
-    .contact { padding:90px 0; text-align:center; background:linear-gradient(120deg,#e5f2f7,#e7f5f0); } .contact h2 { max-width:720px; margin:10px auto 18px; } .contact p { color:var(--muted); margin:0 auto 25px; max-width:540px; }
-    footer { background:var(--ink); color:#bfd0dc; padding:22px 0; font-size:.76rem; } footer .wrap { display:flex; justify-content:space-between; gap:15px; } .top { position:fixed; right:22px; bottom:22px; border:0; background:var(--blue); color:#fff; border-radius:50%; height:42px; width:42px; font-size:18px; cursor:pointer; opacity:0; transform:translateY(8px); transition:.2s; } .top.show { opacity:1; transform:none; }
-    @media (max-width:760px) { .wrap { padding:0 19px; } nav { height:65px; } .links a:not(.button) { display:none; } .hero { grid-template-columns:1fr; padding:38px 0 56px; gap:35px; } .signal { max-width:440px; } section { padding:60px 0; } .section-top { display:block; } .section-copy { margin-top:12px; } .stat-grid,.projects,.skills-grid { grid-template-columns:1fr; } .stat { border-left:0; border-top:1px solid var(--line); padding:22px 0; } .stat:first-child { border-top:0; } .role { grid-template-columns:1fr; gap:8px; } footer .wrap { flex-direction:column; } }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joseph Debrah — Senior Business Intelligence Analyst</title>
+<meta name="description" content="Joseph Debrah — Business Intelligence Analyst specialising in Power BI, data modelling and statutory reporting across public sector, financial services and fintech.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,340..760&family=Fraunces:ital,opsz,wght@1,9..144,400..500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0F1C2E;
+    --ink-soft:#3C4A5E;
+    --mist:#EEF2F0;
+    --paper:#FBFAF7;
+    --line:#DBE1DE;
+    --amber:#C2872B;
+    --amber-soft:#E9C98C;
+    --teal:#2C6C64;
+    --teal-soft:#BFDAD4;
+    --max:1180px;
+    --serif:'Fraunces', serif;
+    --sans:'IBM Plex Sans', sans-serif;
+    --mono:'IBM Plex Mono', monospace;
+  }
+
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    *{animation-duration:0.001ms !important; transition-duration:0.001ms !important;}
+  }
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:var(--sans);
+    font-size:16px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%; display:block;}
+  a{color:inherit;}
+  .wrap{max-width:var(--max); margin:0 auto; padding:0 32px;}
+  @media (max-width:640px){ .wrap{padding:0 20px;} }
+
+  .eyebrow{
+    font-family:var(--mono);
+    font-size:12.5px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:var(--teal);
+    display:flex;
+    align-items:center;
+    gap:10px;
+  }
+  .eyebrow::before{
+    content:"";
+    width:22px; height:1px; background:var(--amber);
+    display:inline-block;
+  }
+
+  h1,h2,h3{font-family:var(--serif); font-weight:600; margin:0; color:var(--ink);}
+  .reveal{opacity:0; transform:translateY(18px); transition:opacity .7s ease, transform .7s ease;}
+  .reveal.in{opacity:1; transform:none;}
+
+  /* ---------- NAV ---------- */
+  header.site{
+    position:sticky; top:0; z-index:50;
+    background:rgba(251,250,247,.86);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  nav.wrap{
+    display:flex; align-items:center; justify-content:space-between;
+    height:76px;
+  }
+  .logo{
+    font-family:var(--serif); font-weight:600; font-size:22px;
+    letter-spacing:.01em;
+  }
+  .logo span{color:var(--amber);}
+  .nav-links{
+    display:flex; align-items:center; gap:34px;
+    font-size:14.5px;
+  }
+  .nav-links a{text-decoration:none; color:var(--ink-soft); position:relative; padding:4px 0;}
+  .nav-links a:not(.btn):hover{color:var(--ink);}
+  .nav-links a:not(.btn)::after{
+    content:""; position:absolute; left:0; bottom:-2px; width:0; height:1px; background:var(--amber);
+    transition:width .25s ease;
+  }
+  .nav-links a:not(.btn):hover::after{width:100%;}
+  .btn{
+    font-family:var(--mono); font-size:13px; text-decoration:none;
+    padding:10px 18px; border-radius:3px; border:1px solid var(--ink);
+    display:inline-flex; align-items:center; gap:8px;
+    transition:background .2s ease, color .2s ease, transform .2s ease;
+    white-space:nowrap;
+  }
+  .btn.primary{background:var(--ink); color:var(--paper);}
+  .btn.primary:hover{background:var(--teal); border-color:var(--teal); transform:translateY(-1px);}
+  .btn.ghost:hover{background:var(--ink); color:var(--paper); transform:translateY(-1px);}
+  .navtoggle{display:none; background:none; border:none; cursor:pointer; padding:6px;}
+  .navtoggle span{display:block; width:22px; height:1.5px; background:var(--ink); margin:5px 0;}
+  @media (max-width:900px){
+    .nav-links{
+      position:fixed; inset:76px 0 auto 0; background:var(--paper);
+      flex-direction:column; align-items:flex-start; padding:24px 20px 30px;
+      border-bottom:1px solid var(--line);
+      transform:translateY(-8px); opacity:0; pointer-events:none;
+      transition:opacity .2s ease, transform .2s ease;
+    }
+    .nav-links.open{opacity:1; transform:none; pointer-events:auto;}
+    .navtoggle{display:block;}
+  }
+
+  /* ---------- HERO ---------- */
+  .hero{position:relative; overflow:hidden; padding:84px 0 60px;}
+  .hero .wrap{
+    display:grid; grid-template-columns:1.05fr .95fr; gap:40px; align-items:center;
+  }
+  .hero h1{
+    font-size:clamp(42px, 6vw, 74px);
+    line-height:1.02;
+    letter-spacing:-.01em;
+    margin:18px 0 22px;
+  }
+  .hero h1 em{font-style:italic; color:var(--amber); font-weight:500;}
+  .hero p.lede{
+    font-size:18px; color:var(--ink-soft); max-width:46ch; margin:0 0 30px;
+  }
+  .hero .cta{display:flex; gap:14px; flex-wrap:wrap;}
+
+  .schema{position:relative; width:100%; aspect-ratio:1/1; max-width:480px; margin:0 auto;}
+  .schema svg{width:100%; height:100%; overflow:visible;}
+  .schema .node-line{
+    stroke:var(--line); stroke-width:1.4;
+    stroke-dasharray:400; stroke-dashoffset:400;
+    animation:draw 1.4s ease forwards;
+  }
+  .schema .node-line.d1{animation-delay:.15s;}
+  .schema .node-line.d2{animation-delay:.3s;}
+  .schema .node-line.d3{animation-delay:.45s;}
+  .schema .node-line.d4{animation-delay:.6s;}
+  @keyframes draw{to{stroke-dashoffset:0;}}
+  .schema .dim{
+    font-family:var(--mono); font-size:11.5px; fill:var(--ink-soft);
+    letter-spacing:.02em;
+  }
+  .schema .dim-box{
+    fill:var(--paper); stroke:var(--line); stroke-width:1;
+  }
+  .schema .photo-clip image{ }
+  .schema-caption{
+    text-align:center; font-family:var(--mono); font-size:11.5px; color:var(--ink-soft);
+    letter-spacing:.08em; text-transform:uppercase; margin-top:10px;
+  }
+
+  /* ---------- IMPACT STRIP ---------- */
+  .impact{
+    border-top:1px solid var(--line); border-bottom:1px solid var(--line);
+    background:var(--mist);
+  }
+  .impact .wrap{
+    display:grid; grid-template-columns:repeat(4,1fr);
+  }
+  .impact-item{
+    padding:26px 22px; border-left:1px solid var(--line);
+  }
+  .impact-item:first-child{border-left:none;}
+  .impact-num{font-family:var(--mono); font-size:30px; color:var(--ink); font-weight:500;}
+  .impact-num .u{color:var(--amber);}
+  .impact-label{font-size:13px; color:var(--ink-soft); margin-top:4px; max-width:22ch;}
+  @media (max-width:760px){
+    .impact .wrap{grid-template-columns:repeat(2,1fr);}
+    .impact-item:nth-child(3){border-left:none;}
+  }
+
+  /* ---------- SECTION SHELL ---------- */
+  section{padding:96px 0;}
+  .section-head{display:flex; justify-content:space-between; align-items:flex-end; gap:24px; margin-bottom:52px; flex-wrap:wrap;}
+  .section-head h2{font-size:clamp(30px,3.6vw,42px);}
+  .section-head p{color:var(--ink-soft); max-width:40ch; margin:10px 0 0; font-size:15px;}
+
+  /* ---------- ABOUT ---------- */
+  .about .wrap{display:grid; grid-template-columns:.9fr 1.1fr; gap:60px;}
+  .about-copy p{color:var(--ink-soft); font-size:16.5px; margin:0 0 18px; max-width:56ch;}
+  .about-facts{border-top:1px solid var(--line);}
+  .fact-row{
+    display:grid; grid-template-columns:140px 1fr; gap:20px;
+    padding:16px 0; border-bottom:1px solid var(--line); font-size:14.5px;
+  }
+  .fact-row .k{font-family:var(--mono); color:var(--teal); font-size:12.5px; letter-spacing:.06em; text-transform:uppercase; padding-top:2px;}
+  .fact-row .v{color:var(--ink);}
+
+  /* ---------- EXPERIENCE ---------- */
+  .exp-row{
+    border-top:1px solid var(--line);
+    padding:34px 0;
+    display:grid; grid-template-columns:200px 1fr; gap:34px;
+  }
+  section#experience .exp-row:last-of-type{border-bottom:1px solid var(--line);}
+  .exp-date{font-family:var(--mono); font-size:13px; color:var(--ink-soft); padding-top:4px;}
+  .exp-role h3{font-size:22px; margin-bottom:2px;}
+  .exp-org{font-family:var(--mono); font-size:13px; color:var(--teal); margin-bottom:16px;}
+  .exp-role ul{margin:0 0 14px; padding-left:18px; color:var(--ink-soft); font-size:15px;}
+  .exp-role li{margin-bottom:7px;}
+  .exp-achieve{
+    margin-top:14px; padding:14px 18px;
+    background:var(--mist); border-left:2px solid var(--amber);
+    font-size:14px; color:var(--ink);
+  }
+  .exp-achieve b{font-family:var(--mono); color:var(--amber); font-weight:500;}
+  @media (max-width:760px){
+    .exp-row{grid-template-columns:1fr;}
+  }
+
+  /* ---------- PROJECTS ---------- */
+  .proj-grid{
+    display:grid; grid-template-columns:repeat(3,1fr); gap:1px;
+    background:var(--line); border:1px solid var(--line);
+  }
+  .proj-card{
+    background:var(--paper); padding:32px 28px; display:flex; flex-direction:column;
+    transition:background .25s ease;
+  }
+  .proj-card:hover{background:var(--mist);}
+  .proj-icon{width:34px; height:34px; margin-bottom:22px;}
+  .proj-card h3{font-size:19px; margin-bottom:10px; line-height:1.25;}
+  .proj-card p{font-size:14px; color:var(--ink-soft); margin:0 0 18px; flex-grow:1;}
+  .tags{display:flex; flex-wrap:wrap; gap:8px;}
+  .tag{
+    font-family:var(--mono); font-size:11px; letter-spacing:.03em;
+    color:var(--teal); border:1px solid var(--teal-soft); padding:4px 9px; border-radius:2px;
+  }
+  @media (max-width:900px){ .proj-grid{grid-template-columns:1fr 1fr;} }
+  @media (max-width:620px){ .proj-grid{grid-template-columns:1fr;} }
+
+  /* ---------- SKILLS ---------- */
+  .skills-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:44px;}
+  .skill-group .eyebrow{margin-bottom:16px;}
+  .skill-list{list-style:none; margin:0; padding:0;}
+  .skill-list li{
+    display:flex; justify-content:space-between; align-items:center;
+    padding:12px 0; border-bottom:1px solid var(--line); font-size:15px;
+  }
+  .skill-list li span.n{font-family:var(--mono); font-size:11px; color:var(--ink-soft);}
+  @media (max-width:820px){ .skills-grid{grid-template-columns:1fr;} }
+
+  /* ---------- EDUCATION ---------- */
+  .edu-wrap{display:grid; grid-template-columns:1.2fr .8fr; gap:60px;}
+  .edu-item{border-top:1px solid var(--line); padding:24px 0;}
+  .edu-item:last-child{border-bottom:1px solid var(--line);}
+  .edu-item h3{font-size:19px;}
+  .edu-org{font-family:var(--mono); font-size:12.5px; color:var(--teal); margin:4px 0 10px;}
+  .edu-thesis{font-size:14px; color:var(--ink-soft); font-style:italic;}
+  .cert-list{list-style:none; margin:0; padding:0;}
+  .cert-list li{
+    padding:13px 0 13px 26px; border-bottom:1px solid var(--line); font-size:14.5px; position:relative;
+  }
+  .cert-list li::before{
+    content:"◆"; position:absolute; left:0; top:14px; color:var(--amber); font-size:9px;
+  }
+  @media (max-width:820px){ .edu-wrap{grid-template-columns:1fr;} }
+
+  /* ---------- CONTACT ---------- */
+  .contact{background:var(--ink); color:var(--paper);}
+  .contact .eyebrow{color:var(--amber-soft);}
+  .contact .eyebrow::before{background:var(--teal-soft);}
+  .contact h2{color:var(--paper); font-size:clamp(34px,5vw,56px); margin:18px 0 26px; max-width:16ch;}
+  .contact-grid{display:grid; grid-template-columns:1.1fr .9fr; gap:40px; align-items:end;}
+  .contact-links{display:flex; flex-direction:column; gap:4px; margin-top:20px;}
+  .contact-links a{
+    text-decoration:none; font-family:var(--mono); font-size:15px; color:var(--paper);
+    padding:14px 0; border-bottom:1px solid rgba(251,250,247,.18);
+    display:flex; justify-content:space-between; align-items:center;
+    transition:opacity .2s ease, padding-left .2s ease;
+  }
+  .contact-links a:hover{opacity:.75; padding-left:6px;}
+  .contact .btn.primary{background:var(--amber); border-color:var(--amber); color:var(--ink);}
+  .contact .btn.primary:hover{background:var(--amber-soft); border-color:var(--amber-soft);}
+  @media (max-width:820px){ .contact-grid{grid-template-columns:1fr;} }
+
+  footer{
+    background:var(--ink); color:rgba(251,250,247,.55);
+    font-size:12.5px; font-family:var(--mono);
+    padding:22px 0; border-top:1px solid rgba(251,250,247,.12);
+  }
+  footer .wrap{display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px;}
+
+  .backtotop{
+    position:fixed; right:20px; bottom:20px;
+    width:42px; height:42px; border-radius:50%;
+    background:var(--ink); color:var(--paper);
+    display:flex; align-items:center; justify-content:center;
+    text-decoration:none; font-size:16px;
+    opacity:0; pointer-events:none; transition:opacity .25s ease, transform .25s ease;
+    z-index:40;
+  }
+  .backtotop.show{opacity:1; pointer-events:auto;}
+  .backtotop:hover{transform:translateY(-3px);}
+
+  @media (max-width:900px){
+    .hero .wrap{grid-template-columns:1fr; text-align:left;}
+    .schema{order:-1; max-width:320px;}
+    .about .wrap{grid-template-columns:1fr;}
+  }
+</style>
 </head>
 <body>
-  <header class="wrap"><nav><a class="brand" href="#home">JD<span>.</span></a><div class="links"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a class="button primary" href="mailto:josephdebrah92@gmail.com">Let's talk <span>→</span></a></div></nav></header>
-  <main>
-    <section id="home" class="wrap hero">
-      <div><div class="eyebrow">Business Intelligence Analyst</div><h1>Making data <em>useful</em>, not just visible.</h1><p class="lead">I turn complex operational data into practical reporting, clear dashboards and insight that helps teams make confident decisions.</p><div class="hero-actions"><a class="button primary" href="mailto:josephdebrah92@gmail.com">Get in touch <span>→</span></a><a class="button outline" href="JOSEPH_DEBRAH_CV_Updated.pdf" target="_blank">Download CV</a></div></div>
-      <aside class="signal"><h2>Impact snapshot</h2><div class="metric"><b>5 years</b><small>of data and BI experience</small><div class="bar"><i style="width:88%"></i></div></div><div class="metric"><b>40%</b><small>reporting-efficiency improvement</small><div class="bar"><i style="width:72%;background:var(--orange)"></i></div></div><div class="metric"><b>25%</b><small>reporting-accuracy improvement</small><div class="bar"><i style="width:60%;background:#8ec5ff"></i></div></div><div class="signal-note">Power BI · SQL · Python · Data modelling</div></aside>
-    </section>
-    <section class="stats"><div class="wrap stat-grid"><div class="stat"><b>5+</b><span>Years of experience</span></div><div class="stat"><b>3</b><span>BI roles and sectors</span></div><div class="stat"><b>40%</b><span>Reporting efficiency gain</span></div><div class="stat"><b>25%</b><span>Accuracy improvement</span></div></div></section>
-    <section id="projects" class="wrap"><div class="section-top"><div><div class="eyebrow">Selected work</div><h2>Data products that answer real questions.</h2></div><p class="section-copy">A selection of the kinds of reporting and analytical solutions I have delivered across operational and customer-focused environments.</p></div><div class="projects"><article class="project"><div class="project-num">01 / REPORTING</div><h3>Enterprise BI Reporting Platform</h3><p>Integrated multiple data sources, built reliable data pipelines and delivered real-time Power BI dashboards for performance reporting.</p><div class="tags"><span>POWER BI</span><span>SQL</span><span>ETL</span></div></article><article class="project"><div class="project-num">02 / ANALYTICS</div><h3>KPI Monitoring &amp; Analytics System</h3><p>Created scalable star-schema reporting models that made performance trends and key metrics easier to track and act upon.</p><div class="tags"><span>DAX</span><span>DATA MODELLING</span><span>KPIs</span></div></article><article class="project"><div class="project-num">03 / GOVERNANCE</div><h3>Data Quality Framework</h3><p>Implemented validation and reconciliation checks to strengthen confidence in reporting, compliance and downstream decisions.</p><div class="tags"><span>QUALITY</span><span>GOVERNANCE</span><span>EXCEL</span></div></article></div></section>
-    <section id="experience" class="experience"><div class="wrap"><div class="eyebrow">Career path</div><h2>Experience turning information into insight.</h2><div class="timeline"><article class="role"><div class="date">JUL 2026 - PRESENT</div><div><h3>Business Intelligence Analyst</h3><div class="company">London Borough of Hounslow</div><p>Supporting Children's Services with high-quality analysis, Power BI dashboards and statutory reporting. Partnering with service leads to improve data quality, performance monitoring and inspection readiness.</p></div></article><article class="role"><div class="date">OCT 2024 - APR 2025</div><div><h3>Customer Operations Analyst</h3><div class="company">Lloyds Bank</div><p>Developed real-time Power BI reporting, integrated data from internal systems and automated reporting processes to improve accuracy and efficiency.</p></div></article><article class="role"><div class="date">MAY 2021 - AUG 2023</div><div><h3>Business Intelligence Analyst</h3><div class="company">Hubtel</div><p>Designed data pipelines and star-schema models, and built interactive dashboards for transactional, operational and customer-performance analysis.</p></div></article></div></div></section>
-    <section id="skills" class="wrap"><div class="section-top"><div><div class="eyebrow">Toolkit</div><h2>Built for the full reporting lifecycle.</h2></div></div><div class="skills-grid"><div class="skill-block"><h3>Analysis &amp; visualisation</h3><div class="skill-list"><span>Power BI</span><span>DAX</span><span>Data storytelling</span><span>KPI reporting</span><span>Advanced Excel</span><span>Power Query</span></div></div><div class="skill-block"><h3>Data &amp; delivery</h3><div class="skill-list"><span>SQL</span><span>Python</span><span>ETL pipelines</span><span>Star schema</span><span>Data validation</span><span>GDPR awareness</span></div></div></div></section>
-    <section class="contact"><div class="wrap"><div class="eyebrow">Get in touch</div><h2>Have a data challenge worth solving?</h2><p>I'm always interested in opportunities where thoughtful analysis can make a tangible difference.</p><a class="button primary" href="mailto:josephdebrah92@gmail.com">josephdebrah92@gmail.com <span>→</span></a></div></section>
-  </main>
-  <footer><div class="wrap"><span>© 2026 Joseph Debrah</span><span>Business Intelligence Analyst · United Kingdom</span></div></footer><button class="top" aria-label="Back to top">↑</button>
-  <script>const topButton=document.querySelector('.top');addEventListener('scroll',()=>topButton.classList.toggle('show',scrollY>500));topButton.onclick=()=>scrollTo({top:0,behavior:'smooth'});</script>
+
+<header class="site">
+  <nav class="wrap">
+    <a href="#top" class="logo">J<span>D</span>.</a>
+    <div class="nav-links" id="navLinks">
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a class="btn ghost" href="assets/Joseph_Debrah_CV.pdf" download>Download CV ↓</a>
+      <a class="btn primary" href="mailto:josephdebrah92@gmail.com">Let's talk →</a>
+    </div>
+    <button class="navtoggle" id="navToggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">SENIOR BUSINESS INTELLIGENCE ANALYST · LONDON, UK</p>
+        <h1>Data becomes<br><em>decisions.</em></h1>
+        <p class="lede">I'm Joseph Debrah. I turn messy, multi-source data into Power BI dashboards and statutory reporting that public sector, financial services and fintech teams can act on with confidence.</p>
+        <div class="cta">
+          <a class="btn primary" href="mailto:josephdebrah92@gmail.com">Get in touch →</a>
+          <a class="btn ghost" href="assets/Joseph_Debrah_CV.pdf" download>Download CV</a>
+        </div>
+      </div>
+
+      <div>
+        <div class="schema">
+          <svg viewBox="0 0 480 480">
+            <line class="node-line d1" x1="240" y1="240" x2="240" y2="70"/>
+            <line class="node-line d2" x1="240" y1="240" x2="420" y2="190"/>
+            <line class="node-line d3" x1="240" y1="240" x2="400" y2="380"/>
+            <line class="node-line d4" x1="240" y1="240" x2="70" y2="360"/>
+            <line class="node-line d1" x1="240" y1="240" x2="60" y2="150"/>
+
+            <rect class="dim-box" x="150" y="20" width="180" height="34" rx="3"/>
+            <text class="dim" x="240" y="41" text-anchor="middle">POWER BI · DAX</text>
+
+            <rect class="dim-box" x="330" y="160" width="150" height="34" rx="3"/>
+            <text class="dim" x="405" y="181" text-anchor="middle">SQL · PYTHON</text>
+
+            <rect class="dim-box" x="300" y="365" width="180" height="34" rx="3"/>
+            <text class="dim" x="390" y="386" text-anchor="middle">GOVERNANCE · GDPR</text>
+
+            <rect class="dim-box" x="10" y="345" width="180" height="34" rx="3"/>
+            <text class="dim" x="100" y="366" text-anchor="middle">STAKEHOLDER INSIGHT</text>
+
+            <rect class="dim-box" x="10" y="130" width="160" height="34" rx="3"/>
+            <text class="dim" x="90" y="151" text-anchor="middle">ETL · MODELLING</text>
+
+            <clipPath id="photoClip"><circle cx="240" cy="240" r="118"/></clipPath>
+            <circle cx="240" cy="240" r="122" fill="var(--mist)" stroke="var(--amber)" stroke-width="1.5"/>
+            <g class="photo-clip" clip-path="url(#photoClip)">
+              <image href="assets/joseph.png" x="122" y="102" height="290" preserveAspectRatio="xMidYMid slice"/>
+            </g>
+          </svg>
+        </div>
+        <p class="schema-caption">fact: joseph_debrah → dimensions</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- IMPACT -->
+  <section class="impact">
+    <div class="wrap">
+      <div class="impact-item">
+        <div class="impact-num">5<span class="u">+</span></div>
+        <div class="impact-label">Years across public sector, financial services &amp; fintech</div>
+      </div>
+      <div class="impact-item">
+        <div class="impact-num">40<span class="u">%</span></div>
+        <div class="impact-label">Reporting efficiency gained through automation</div>
+      </div>
+      <div class="impact-item">
+        <div class="impact-num">25<span class="u">%</span></div>
+        <div class="impact-label">Reporting accuracy improvement via validation frameworks</div>
+      </div>
+      <div class="impact-item">
+        <div class="impact-num">95<span class="u">%</span></div>
+        <div class="impact-label">Accuracy of a fraud detection model he built and trained</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="wrap">
+      <div class="reveal">
+        <p class="eyebrow">PROFILE</p>
+        <h2 style="font-size:clamp(28px,3.4vw,38px); margin:18px 0 0;">Reporting that holds up under inspection.</h2>
+      </div>
+      <div class="reveal">
+        <div class="about-copy">
+          <p>I design and deliver enterprise reporting solutions across the public sector, financial services and fintech, turning complex, multi-source data into clear, actionable insight through scalable data models and dynamic Power BI dashboards.</p>
+          <p>My work has improved reporting accuracy, automated manual processes, and helped senior stakeholders make data-informed decisions. I'm ready to bring that experience into a senior analyst role, owning BI strategy, governance and mentoring within a growing data function.</p>
+        </div>
+        <div class="about-facts">
+          <div class="fact-row"><div class="k">Based in</div><div class="v">United Kingdom</div></div>
+          <div class="fact-row"><div class="k">Currently</div><div class="v">Business Intelligence Analyst, London Borough of Hounslow — Children's Services</div></div>
+          <div class="fact-row"><div class="k">Focus</div><div class="v">Power BI · SQL · Python · Data modelling · Statutory &amp; regulatory reporting</div></div>
+          <div class="fact-row"><div class="k">Education</div><div class="v">MSc IT with Business Intelligence, Robert Gordon University</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2>Experience</h2>
+        <p>Three roles, one throughline: making messy data safe to act on.</p>
+      </div>
+
+      <div class="exp-row reveal">
+        <div class="exp-date">JUL 2026 — PRESENT</div>
+        <div class="exp-role">
+          <h3>Business Intelligence Analyst</h3>
+          <div class="exp-org">London Borough of Hounslow · United Kingdom</div>
+          <ul>
+            <li>Delivers data analysis, dashboards and statutory reporting for Children's Services, with a focus on Early Help and the Family First Partnership Programme.</li>
+            <li>Transforms data from internal systems and external partners into insight that supports better outcomes for children and young people.</li>
+            <li>Builds and maintains Power BI reports and datasets, applying data modelling and SQL to service and stakeholder needs.</li>
+            <li>Partners with Data Leads, frontline colleagues and service leads to define reporting requirements and support inspection readiness.</li>
+          </ul>
+          <div class="exp-achieve"><b>Result —</b> Standardised Power BI dashboards across Early Help and the Family First Partnership Programme, improving statutory reporting readiness for inspections.</div>
+        </div>
+      </div>
+
+      <div class="exp-row reveal">
+        <div class="exp-date">OCT 2024 — APR 2025</div>
+        <div class="exp-role">
+          <h3>Customer Operations Analyst</h3>
+          <div class="exp-org">Lloyds Bank · United Kingdom</div>
+          <ul>
+            <li>Developed and maintained Power BI dashboards delivering real-time insight into operational and customer performance.</li>
+            <li>Analysed large datasets to identify trends and provide actionable insight for business improvement.</li>
+            <li>Integrated data from multiple internal systems, ensuring accuracy, consistency and data integrity.</li>
+            <li>Automated reporting processes using Power Query, Excel and VBA, and applied governance practices to meet internal standards and data privacy requirements.</li>
+          </ul>
+          <div class="exp-achieve"><b>Result —</b> +25% reporting accuracy through enhanced validation frameworks, and a 35% reduction in manual reporting effort.</div>
+        </div>
+      </div>
+
+      <div class="exp-row reveal">
+        <div class="exp-date">MAY 2021 — AUG 2023</div>
+        <div class="exp-role">
+          <h3>Business Intelligence Analyst</h3>
+          <div class="exp-org">Hubtel</div>
+          <ul>
+            <li>Managed and analysed large-scale transactional and operational datasets to support business decision making.</li>
+            <li>Connected and integrated data from databases, APIs and flat files into unified reporting solutions.</li>
+            <li>Designed ETL processes and data pipelines using SQL, Python and Power Query, and built star-schema data models optimised for performance and scalability in Power BI.</li>
+            <li>Developed interactive dashboards to monitor KPIs, customer behaviour and operational performance, automating workflows with Excel VBA to reduce manual effort.</li>
+          </ul>
+          <div class="exp-achieve"><b>Result —</b> +40% reporting efficiency through automation and streamlined pipelines, contributing to a 20% improvement in operational performance.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="work">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2>Selected work</h2>
+        <p>Data products built to answer real, often statutory, questions.</p>
+      </div>
+
+      <div class="proj-grid reveal">
+
+        <div class="proj-card">
+          <svg class="proj-icon" viewBox="0 0 40 40"><circle cx="20" cy="20" r="4" fill="none" stroke="var(--amber)" stroke-width="1.6"/><circle cx="6" cy="8" r="2.4" fill="none" stroke="var(--teal)" stroke-width="1.4"/><circle cx="34" cy="8" r="2.4" fill="none" stroke="var(--teal)" stroke-width="1.4"/><circle cx="6" cy="32" r="2.4" fill="none" stroke="var(--teal)" stroke-width="1.4"/><circle cx="34" cy="32" r="2.4" fill="none" stroke="var(--teal)" stroke-width="1.4"/><line x1="17.5" y1="17.5" x2="7.5" y2="9.5" stroke="var(--line)"/><line x1="22.5" y1="17.5" x2="32.5" y2="9.5" stroke="var(--line)"/><line x1="17.5" y1="22.5" x2="7.5" y2="30.5" stroke="var(--line)"/><line x1="22.5" y1="22.5" x2="32.5" y2="30.5" stroke="var(--line)"/></svg>
+          <h3>Family First Partnership Reporting Suite</h3>
+          <p>A four-page Power BI reporting suite for Children's Services built to mirror Ofsted and statutory data-return requirements, giving service leads inspection-ready visibility.</p>
+          <div class="tags"><span class="tag">POWER BI</span><span class="tag">DAX</span><span class="tag">STATUTORY</span></div>
+        </div>
+
+        <div class="proj-card">
+          <svg class="proj-icon" viewBox="0 0 40 40"><rect x="16" y="4" width="8" height="8" fill="none" stroke="var(--amber)" stroke-width="1.6"/><rect x="4" y="28" width="8" height="8" fill="none" stroke="var(--teal)" stroke-width="1.4"/><rect x="28" y="28" width="8" height="8" fill="none" stroke="var(--teal)" stroke-width="1.4"/><line x1="20" y1="12" x2="8" y2="28" stroke="var(--line)"/><line x1="20" y1="12" x2="32" y2="28" stroke="var(--line)"/></svg>
+          <h3>Enterprise Star-Schema Data Warehouse</h3>
+          <p>Designed and implemented a star-schema data warehouse in SQL Server, giving analysts a single, reliable structure for in-depth business analysis and reporting.</p>
+          <div class="tags"><span class="tag">SQL SERVER</span><span class="tag">MODELLING</span><span class="tag">ETL</span></div>
+        </div>
+
+        <div class="proj-card">
+          <svg class="proj-icon" viewBox="0 0 40 40"><path d="M20 4 L34 12 V28 L20 36 L6 28 V12 Z" fill="none" stroke="var(--amber)" stroke-width="1.6"/><path d="M14 20 L18 24 L27 15" fill="none" stroke="var(--teal)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <h3>Credit Card Fraud Detection Model</h3>
+          <p>Built a machine learning model to flag fraudulent card transactions, achieving 95% accuracy — later informing 3D Secure authentication decisions at Hubtel.</p>
+          <div class="tags"><span class="tag">PYTHON</span><span class="tag">ML</span><span class="tag">FRAUD</span></div>
+        </div>
+
+        <div class="proj-card">
+          <svg class="proj-icon" viewBox="0 0 40 40"><circle cx="10" cy="10" r="3" fill="none" stroke="var(--teal)" stroke-width="1.4"/><circle cx="30" cy="10" r="3" fill="none" stroke="var(--teal)" stroke-width="1.4"/><circle cx="20" cy="30" r="4" fill="none" stroke="var(--amber)" stroke-width="1.6"/><line x1="12.4" y1="11.6" x2="17.6" y2="27" stroke="var(--line)"/><line x1="27.6" y1="11.6" x2="22.4" y2="27" stroke="var(--line)"/><line x1="13" y1="10" x2="27" y2="10" stroke="var(--line)"/></svg>
+          <h3>ML Recommendation Engine — MSc Thesis</h3>
+          <p>Developed a machine learning recommendation system using customer online interaction data and purchase history, applied to an e-commerce setting to optimise sales.</p>
+          <div class="tags"><span class="tag">MACHINE LEARNING</span><span class="tag">MSc THESIS</span><span class="tag">PYTHON</span></div>
+        </div>
+
+        <div class="proj-card">
+          <svg class="proj-icon" viewBox="0 0 40 40"><rect x="10" y="6" width="20" height="28" rx="2" fill="none" stroke="var(--amber)" stroke-width="1.6"/><line x1="10" y1="12" x2="30" y2="12" stroke="var(--line)"/><path d="M16 22 L19 25 L25 18" fill="none" stroke="var(--teal)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <h3>3D Secure Authentication Rollout</h3>
+          <p>Led implementation of 3D Secure authentication for online transactions at Hubtel, strengthening payment security across the platform.</p>
+          <div class="tags"><span class="tag">PAYMENTS</span><span class="tag">SECURITY</span></div>
+        </div>
+
+        <div class="proj-card">
+          <svg class="proj-icon" viewBox="0 0 40 40"><rect x="4" y="26" width="6" height="10" fill="none" stroke="var(--teal)" stroke-width="1.4"/><rect x="17" y="18" width="6" height="18" fill="none" stroke="var(--amber)" stroke-width="1.6"/><rect x="30" y="10" width="6" height="26" fill="none" stroke="var(--teal)" stroke-width="1.4"/></svg>
+          <h3>KPI &amp; Data Quality Framework</h3>
+          <p>Implemented validation and reconciliation checks across reporting pipelines to strengthen confidence in KPIs, compliance and downstream decisions.</p>
+          <div class="tags"><span class="tag">GOVERNANCE</span><span class="tag">EXCEL</span><span class="tag">QUALITY</span></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2>Toolkit</h2>
+        <p>Built for the full reporting lifecycle — from raw source to signed-off dashboard.</p>
+      </div>
+      <div class="skills-grid reveal">
+        <div class="skill-group">
+          <p class="eyebrow">ANALYSIS &amp; VISUALISATION</p>
+          <ul class="skill-list">
+            <li>Power BI dashboard design <span class="n">CORE</span></li>
+            <li>DAX &amp; data modelling <span class="n">CORE</span></li>
+            <li>Data storytelling <span class="n">CORE</span></li>
+            <li>Advanced Excel — VBA, Power Query <span class="n">CORE</span></li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <p class="eyebrow">DATA &amp; DELIVERY</p>
+          <ul class="skill-list">
+            <li>SQL &amp; Python <span class="n">CORE</span></li>
+            <li>ETL pipeline design <span class="n">CORE</span></li>
+            <li>Star-schema modelling <span class="n">CORE</span></li>
+            <li>Data validation &amp; QA <span class="n">CORE</span></li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <p class="eyebrow">GOVERNANCE &amp; LEADERSHIP</p>
+          <ul class="skill-list">
+            <li>BI strategy &amp; roadmap <span class="n">SENIOR</span></li>
+            <li>Data governance &amp; GDPR <span class="n">SENIOR</span></li>
+            <li>Stakeholder engagement <span class="n">SENIOR</span></li>
+            <li>Team leadership &amp; mentoring <span class="n">SENIOR</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2>Education &amp; certifications</h2>
+      </div>
+      <div class="edu-wrap reveal">
+        <div>
+          <div class="edu-item">
+            <p class="eyebrow" style="margin-bottom:8px;">2023 — 2024</p>
+            <h3>MSc Information Technology with Business Intelligence</h3>
+            <div class="edu-org">Robert Gordon University · United Kingdom</div>
+            <p class="edu-thesis">Thesis — Building a machine learning recommendation system using customer online interaction data and purchase history.</p>
+          </div>
+          <div class="edu-item">
+            <p class="eyebrow" style="margin-bottom:8px;">BSc, 2:1</p>
+            <h3>Quantity Surveying and Construction Economics</h3>
+            <div class="edu-org">Kwame Nkrumah University of Science and Technology · Ghana</div>
+          </div>
+        </div>
+        <div>
+          <p class="eyebrow" style="margin-bottom:8px;">CERTIFICATIONS</p>
+          <ul class="cert-list">
+            <li>Microsoft Power BI for Data Analytics</li>
+            <li>Data Analysis with Python</li>
+            <li>Machine Learning with Python</li>
+            <li>Excel for Data Analysis</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <p class="eyebrow">GET IN TOUCH</p>
+      <div class="contact-grid">
+        <div>
+          <h2>Have a data challenge worth solving?</h2>
+          <p style="color:rgba(251,250,247,.7); max-width:44ch; font-size:15.5px;">I'm always interested in senior BI opportunities where thoughtful analysis, clean data models and clear reporting can make a tangible difference.</p>
+          <div style="margin-top:26px;"><a class="btn primary" href="mailto:josephdebrah92@gmail.com">Email Joseph →</a></div>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:josephdebrah92@gmail.com"><span>Email</span><span>josephdebrah92@gmail.com</span></a>
+          <a href="tel:+447425356398"><span>Phone</span><span>07425 356398</span></a>
+          <a href="https://github.com/joodebb" target="_blank" rel="noopener"><span>GitHub</span><span>joodebb ↗</span></a>
+          <a href="assets/Joseph_Debrah_CV.pdf" download><span>CV</span><span>Download PDF ↓</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Joseph Debrah — Business Intelligence Analyst, United Kingdom</span>
+    <span>fact_table: joseph_debrah · dim_experience · dim_skills · dim_education</span>
+  </div>
+</footer>
+
+<a href="#top" class="backtotop" id="backtotop" aria-label="Back to top">↑</a>
+
+<script>
+  // mobile nav
+  const navToggle = document.getElementById('navToggle');
+  const navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', () => navLinks.classList.toggle('open'));
+  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
+
+  // scroll reveal
+  const revealEls = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting){
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, {threshold:0.12});
+    revealEls.forEach(el => io.observe(el));
+  } else {
+    revealEls.forEach(el => el.classList.add('in'));
+  }
+
+  // back to top
+  const backtotop = document.getElementById('backtotop');
+  window.addEventListener('scroll', () => {
+    backtotop.classList.toggle('show', window.scrollY > 600);
+  });
+</script>
+
 </body>
 </html>
